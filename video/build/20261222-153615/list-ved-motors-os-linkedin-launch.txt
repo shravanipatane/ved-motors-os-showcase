@@ -1,3 +1,0 @@
-file 'intro.mp4'
-file 'short-O01-login-dashboard.mp4'
-file 'end.mp4'
