@@ -1,3 +1,3 @@
 # Demo
 
-Add your approved public demo video link here when available.
+[Watch the demo video](ved-motors-os-demo.mp4)
